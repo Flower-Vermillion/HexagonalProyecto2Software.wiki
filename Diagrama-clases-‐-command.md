@@ -1,1 +1,1 @@
-<img width="4539" height="2631" alt="command" src="https://github.com/user-attachments/assets/2730296f-d4f5-40d3-99cc-0772d91e27d1" />
+<img width="4491" height="2427" alt="diagrama de clases command" src="https://github.com/user-attachments/assets/21b6a24f-25a7-4f27-95ea-c52a41458ac7" />
